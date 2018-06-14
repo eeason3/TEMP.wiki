@@ -1,5 +1,4 @@
-Welcome to the TEMP wiki!
-
+### Georgia Name Change:
 
 https://www.georgialegalaid.org/issues/family-law-and-domestic-violence/changing-names?channel=forms-and-tool-kits&category=forms-to-print-out 
 
@@ -7,7 +6,7 @@ https://www.georgialegalaid.org/resource/paupers-affidavit-request-to-file-witho
 
 https://www.georgialegalaid.org/resource/name-change-self-help-packet-for-adults?ref=oJaah 
 
-Cobb county:
+### Cobb county:
 
 https://cobbcounty.org/images/documents/lawlibrary/forms/NameChangeAdult/AdultNamePacket.pdf 
 
@@ -15,11 +14,11 @@ https://www.cobbsuperiorcourtclerk.com/courts/fees/
 
 https://georgia.gov/popular-topic/name-changes 
 
-South Carolina:
+### South Carolina:
 
 https://www.wikihow.com/Change-Your-Name-in-South-Carolina 
 
-General Change of Residence:
+### General Change of Residence:
 
 https://www.usa.gov/chat 
 
