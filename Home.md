@@ -14,6 +14,12 @@ https://www.cobbsuperiorcourtclerk.com/courts/fees/
 
 https://georgia.gov/popular-topic/name-changes 
 
+### Fulton County:
+
+https://www.fultoncourt.org/family/family-flic.php
+
+https://www.georgialegalaid.org/organization/fulton-county-family-law-information-center?ref=8pg8R
+
 ### South Carolina:
 
 https://www.wikihow.com/Change-Your-Name-in-South-Carolina 
