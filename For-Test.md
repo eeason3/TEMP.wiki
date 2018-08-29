@@ -9,5 +9,4 @@ http://c2-int.eastus.cloudapp.azure.com:8444/reset-password?token=eyJhbGciOiJSUz
 
 http://c2-int.eastus.cloudapp.azure.com:8444/images/elavon_converge_logo.svg
 
-http://c2-int.eastus.cloud=
-app.azure.com:8444/images/Visa.png
+http://c2-int.eastus.cloudapp.app.azure.com:8444/images/Visa.png
